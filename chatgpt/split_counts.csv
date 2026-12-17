@@ -1,0 +1,5 @@
+split,subset,rows,groups,class_0,class_1
+80_20,train,621,614,404,217
+80_20,test,155,154,101,54
+68_32,train,527,522,350,177
+68_32,test,249,246,155,94

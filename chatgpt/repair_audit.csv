@@ -1,0 +1,880 @@
+source_row,column,original,category,parsed
+11,Pregnancies,"""2""",quoted_number,2.0
+26,Pregnancies,"""9""",quoted_number,9.0
+51,Pregnancies,"""7""",quoted_number,7.0
+67,Pregnancies,"""7""",quoted_number,7.0
+90,Pregnancies,? ,missing_marker,
+128,Pregnancies,? ,missing_marker,
+129,Pregnancies,"""3""",quoted_number,3.0
+142,Pregnancies,? ,missing_marker,
+168,Pregnancies,? ,missing_marker,
+170,Pregnancies,? ,missing_marker,
+178,Pregnancies,"""8""",quoted_number,8.0
+196,Pregnancies,"""11""",quoted_number,11.0
+200,Pregnancies,"""3""",quoted_number,3.0
+237,Pregnancies,"""3""",quoted_number,3.0
+244,Pregnancies,"""4""",quoted_number,4.0
+249,Pregnancies,"""10""",quoted_number,10.0
+262,Pregnancies,? ,missing_marker,
+267,Pregnancies,"""4""",quoted_number,4.0
+272,Pregnancies,"""2""",quoted_number,2.0
+274,Pregnancies,"""2""",quoted_number,2.0
+283,Pregnancies,"""0""",quoted_number,0.0
+295,Pregnancies,"""2""",quoted_number,2.0
+296,Pregnancies,"""1""",quoted_number,1.0
+319,Pregnancies,? ,missing_marker,
+322,Pregnancies,"""6""",quoted_number,6.0
+328,Pregnancies,? ,missing_marker,
+334,Pregnancies,"""2""",quoted_number,2.0
+336,Pregnancies,"""12""",quoted_number,12.0
+343,Pregnancies,? ,missing_marker,
+362,Pregnancies,"""1""",quoted_number,1.0
+369,Pregnancies,? ,missing_marker,
+378,Pregnancies,? ,missing_marker,
+382,Pregnancies,"""0""",quoted_number,0.0
+400,Pregnancies,? ,missing_marker,
+404,Pregnancies,"""6""",quoted_number,6.0
+415,Pregnancies,? ,missing_marker,
+427,Pregnancies,? ,missing_marker,
+428,Pregnancies,"""4""",quoted_number,4.0
+452,Pregnancies,? ,missing_marker,
+459,Pregnancies,"""1""",quoted_number,1.0
+474,Pregnancies,"""0""",quoted_number,0.0
+480,Pregnancies,? ,missing_marker,
+482,Pregnancies,"""4""",quoted_number,4.0
+484,Pregnancies,"""0""",quoted_number,0.0
+489,Pregnancies,"""1""",quoted_number,1.0
+502,Pregnancies,? ,missing_marker,
+514,Pregnancies,"""0""",quoted_number,0.0
+525,Pregnancies,"""6""",quoted_number,6.0
+542,Pregnancies,? ,missing_marker,
+547,Pregnancies,? ,missing_marker,
+549,Pregnancies,"""5""",quoted_number,5.0
+592,Pregnancies,? ,missing_marker,
+605,Pregnancies,? ,missing_marker,
+611,Pregnancies,"""0""",quoted_number,0.0
+614,Pregnancies,? ,missing_marker,
+628,Pregnancies,"""4""",quoted_number,4.0
+635,Pregnancies,"""2""",quoted_number,2.0
+653,Pregnancies,? ,missing_marker,
+672,Pregnancies,"""9""",quoted_number,9.0
+674,Pregnancies,"""1""",quoted_number,1.0
+689,Pregnancies,"""3""",quoted_number,3.0
+691,Pregnancies,? ,missing_marker,
+698,Pregnancies,? ,missing_marker,
+717,Pregnancies,"""3""",quoted_number,3.0
+719,Pregnancies,"""3""",quoted_number,3.0
+732,Pregnancies,"""2""",quoted_number,2.0
+773,Pregnancies,"""4""",quoted_number,4.0
+774,Pregnancies,"""1""",quoted_number,1.0
+8,Glucose,116 mg/dL,unit_label,116.0
+9,Glucose,78 mg/dL,unit_label,78.0
+10,Glucose,115 mg/dL,unit_label,115.0
+12,Glucose,125 mg/dL,unit_label,125.0
+13,Glucose,?,missing_marker,
+14,Glucose,missing,missing_marker,
+19,Glucose,null,missing_marker,
+31,Glucose,145 mg/dL,unit_label,145.0
+37,Glucose,122 mg/dL,unit_label,122.0
+48,Glucose,180 mg/dL,unit_label,180.0
+52,Glucose,105 mg/dL,unit_label,105.0
+56,Glucose,176 mg/dL,unit_label,176.0
+65,Glucose,44 mg/dL,unit_label,44.0
+67,Glucose,114 mg/dL,unit_label,114.0
+85,Glucose,N/A,missing_marker,
+92,Glucose,107 mg/dL,unit_label,107.0
+93,Glucose,?,missing_marker,
+98,Glucose,N/A,missing_marker,
+105,Glucose,125 mg/dL,unit_label,125.0
+111,Glucose,83 mg/dL,unit_label,83.0
+113,Glucose,171 mg/dL,unit_label,171.0
+130,Glucose,118 mg/dL,unit_label,118.0
+137,Glucose,96 mg/dL,unit_label,96.0
+139,Glucose,100 mg/dL,unit_label,100.0
+145,Glucose,108 mg/dL,unit_label,108.0
+147,Glucose,154 mg/dL,unit_label,154.0
+150,Glucose,null,missing_marker,
+151,Glucose,147 mg/dL,unit_label,147.0
+175,Glucose,87 mg/dL,unit_label,87.0
+184,Glucose,119 mg/dL,unit_label,119.0
+193,Glucose,N/A,missing_marker,
+194,Glucose,123 mg/dL,unit_label,123.0
+208,Glucose,111 mg/dL,unit_label,111.0
+209,Glucose,196 mg/dL,unit_label,196.0
+217,Glucose,112 mg/dL,unit_label,112.0
+222,Glucose,112 mg/dL,unit_label,112.0
+226,Glucose,?,missing_marker,
+231,Glucose,N/A,missing_marker,
+236,Glucose,122 mg/dL,unit_label,122.0
+255,Glucose,null,missing_marker,
+261,Glucose,193 mg/dL,unit_label,193.0
+266,Glucose,?,missing_marker,
+290,Glucose,N/A,missing_marker,
+296,Glucose,128 mg/dL,unit_label,128.0
+299,Glucose,?,missing_marker,
+300,Glucose,?,missing_marker,
+301,Glucose,100 mg/dL,unit_label,100.0
+309,Glucose,missing,missing_marker,
+327,Glucose,112 mg/dL,unit_label,112.0
+340,Glucose,115 mg/dL,unit_label,115.0
+342,Glucose,178 mg/dL,unit_label,178.0
+347,Glucose,missing,missing_marker,
+349,Glucose,139 mg/dL,unit_label,139.0
+350,Glucose,116 mg/dL,unit_label,116.0
+360,Glucose,129 mg/dL,unit_label,129.0
+402,Glucose,193 mg/dL,unit_label,193.0
+413,Glucose,102 mg/dL,unit_label,102.0
+422,Glucose,N/A,missing_marker,
+426,Glucose,115 mg/dL,unit_label,115.0
+430,Glucose,?,missing_marker,
+432,Glucose,95 mg/dL,unit_label,95.0
+436,Glucose,139 mg/dL,unit_label,139.0
+445,Glucose,117 mg/dL,unit_label,117.0
+451,Glucose,null,missing_marker,
+459,Glucose,135 mg/dL,unit_label,135.0
+464,Glucose,?,missing_marker,
+471,Glucose,null,missing_marker,
+478,Glucose,missing,missing_marker,
+491,Glucose,99 mg/dL,unit_label,99.0
+501,Glucose,195 mg/dL,unit_label,195.0
+510,Glucose,130 mg/dL,unit_label,130.0
+521,Glucose,76 mg/dL,unit_label,76.0
+523,Glucose,68 mg/dL,unit_label,68.0
+528,Glucose,87 mg/dL,unit_label,87.0
+531,Glucose,?,missing_marker,
+538,Glucose,N/A,missing_marker,
+548,Glucose,N/A,missing_marker,
+552,Glucose,N/A,missing_marker,
+554,Glucose,84 mg/dL,unit_label,84.0
+573,Glucose,null,missing_marker,
+588,Glucose,93 mg/dL,unit_label,93.0
+596,Glucose,82 mg/dL,unit_label,82.0
+613,Glucose,106 mg/dL,unit_label,106.0
+621,Glucose,112 mg/dL,unit_label,112.0
+628,Glucose,?,missing_marker,
+633,Glucose,?,missing_marker,
+635,Glucose,111 mg/dL,unit_label,111.0
+640,Glucose,missing,missing_marker,
+648,Glucose,missing,missing_marker,
+653,Glucose,91 mg/dL,unit_label,91.0
+654,Glucose,missing,missing_marker,
+657,Glucose,missing,missing_marker,
+680,Glucose,93 mg/dL,unit_label,93.0
+701,Glucose,127 mg/dL,unit_label,127.0
+709,Glucose,115 mg/dL,unit_label,115.0
+710,Glucose,127 mg/dL,unit_label,127.0
+723,Glucose,83 mg/dL,unit_label,83.0
+758,Glucose,128 mg/dL,unit_label,128.0
+759,Glucose,137 mg/dL,unit_label,137.0
+774,Glucose,135 mg/dL,unit_label,135.0
+8,BloodPressure,n/a,missing_marker,
+14,BloodPressure,74 mmHg,unit_label,74.0
+22,BloodPressure,70 mmHg,unit_label,70.0
+28,BloodPressure,70 mmHg,unit_label,70.0
+29,BloodPressure,None,missing_marker,
+32,BloodPressure,?,missing_marker,
+42,BloodPressure,-999,missing_marker,
+44,BloodPressure,84 mmHg,unit_label,84.0
+46,BloodPressure,n/a,missing_marker,
+58,BloodPressure,50 mmHg,unit_label,50.0
+98,BloodPressure,72 mmHg,unit_label,72.0
+118,BloodPressure,92 mmHg,unit_label,92.0
+122,BloodPressure,n/a,missing_marker,
+136,BloodPressure,74 mmHg,unit_label,74.0
+151,BloodPressure,78 mmHg,unit_label,78.0
+153,BloodPressure,74 mmHg,unit_label,74.0
+161,BloodPressure,-999,missing_marker,
+170,BloodPressure,68 mmHg,unit_label,68.0
+171,BloodPressure,66 mmHg,unit_label,66.0
+181,BloodPressure,n/a,missing_marker,
+182,BloodPressure,82 mmHg,unit_label,82.0
+206,BloodPressure,70 mmHg,unit_label,70.0
+216,BloodPressure,65 mmHg,unit_label,65.0
+220,BloodPressure,68 mmHg,unit_label,68.0
+221,BloodPressure,74 mmHg,unit_label,74.0
+227,BloodPressure,66 mmHg,unit_label,66.0
+229,BloodPressure,76 mmHg,unit_label,76.0
+230,BloodPressure,52 mmHg,unit_label,52.0
+241,BloodPressure,84 mmHg,unit_label,84.0
+247,BloodPressure,None,missing_marker,
+248,BloodPressure,85 mmHg,unit_label,85.0
+253,BloodPressure,52 mmHg,unit_label,52.0
+266,BloodPressure,-999,missing_marker,
+269,BloodPressure,-999,missing_marker,
+272,BloodPressure,-999,missing_marker,
+284,BloodPressure,n/a,missing_marker,
+288,BloodPressure,74 mmHg,unit_label,74.0
+292,BloodPressure,72 mmHg,unit_label,72.0
+308,BloodPressure,76 mmHg,unit_label,76.0
+309,BloodPressure,68 mmHg,unit_label,68.0
+314,BloodPressure,n/a,missing_marker,
+317,BloodPressure,?,missing_marker,
+345,BloodPressure,n/a,missing_marker,
+346,BloodPressure,None,missing_marker,
+357,BloodPressure,78 mmHg,unit_label,78.0
+362,BloodPressure,76 mmHg,unit_label,76.0
+380,BloodPressure,?,missing_marker,
+392,BloodPressure,68 mmHg,unit_label,68.0
+394,BloodPressure,None,missing_marker,
+396,BloodPressure,72 mmHg,unit_label,72.0
+407,BloodPressure,64 mmHg,unit_label,64.0
+419,BloodPressure,n/a,missing_marker,
+427,BloodPressure,78 mmHg,unit_label,78.0
+429,BloodPressure,0 mmHg,unit_label,0.0
+446,BloodPressure,70 mmHg,unit_label,70.0
+448,BloodPressure,78 mmHg,unit_label,78.0
+452,BloodPressure,74 mmHg,unit_label,74.0
+456,BloodPressure,0 mmHg,unit_label,0.0
+476,BloodPressure,90 mmHg,unit_label,90.0
+478,BloodPressure,84 mmHg,unit_label,84.0
+480,BloodPressure,76 mmHg,unit_label,76.0
+482,BloodPressure,-999,missing_marker,
+494,BloodPressure,-999,missing_marker,
+504,BloodPressure,72 mmHg,unit_label,72.0
+505,BloodPressure,68 mmHg,unit_label,68.0
+519,BloodPressure,88 mmHg,unit_label,88.0
+527,BloodPressure,58 mmHg,unit_label,58.0
+535,BloodPressure,66 mmHg,unit_label,66.0
+537,BloodPressure,56 mmHg,unit_label,56.0
+552,BloodPressure,110 mmHg,unit_label,110.0
+555,BloodPressure,88 mmHg,unit_label,88.0
+561,BloodPressure,None,missing_marker,
+564,BloodPressure,66 mmHg,unit_label,66.0
+565,BloodPressure,None,missing_marker,
+574,BloodPressure,None,missing_marker,
+579,BloodPressure,44 mmHg,unit_label,44.0
+582,BloodPressure,70 mmHg,unit_label,70.0
+587,BloodPressure,76 mmHg,unit_label,76.0
+619,BloodPressure,96 mmHg,unit_label,96.0
+623,BloodPressure,86 mmHg,unit_label,86.0
+635,BloodPressure,60 mmHg,unit_label,60.0
+639,BloodPressure,74 mmHg,unit_label,74.0
+640,BloodPressure,76 mmHg,unit_label,76.0
+643,BloodPressure,86 mmHg,unit_label,86.0
+648,BloodPressure,-999,missing_marker,
+654,BloodPressure,None,missing_marker,
+669,BloodPressure,82 mmHg,unit_label,82.0
+688,BloodPressure,74 mmHg,unit_label,74.0
+726,BloodPressure,n/a,missing_marker,
+727,BloodPressure,94 mmHg,unit_label,94.0
+733,BloodPressure,78 mmHg,unit_label,78.0
+739,BloodPressure,86 mmHg,unit_label,86.0
+752,BloodPressure,-999,missing_marker,
+753,BloodPressure,70 mmHg,unit_label,70.0
+764,BloodPressure,?,missing_marker,
+768,BloodPressure,72 mmHg,unit_label,72.0
+772,BloodPressure,88 mmHg,unit_label,88.0
+36,Insulin,N/A,missing_marker,
+67,Insulin,zero,spelled_zero,0.0
+71,Insulin,N/A,missing_marker,
+96,Insulin,zero,spelled_zero,0.0
+99,Insulin,zero,spelled_zero,0.0
+100,Insulin,N/A,missing_marker,
+111,Insulin,N/A,missing_marker,
+126,Insulin,N/A,missing_marker,
+127,Insulin,zero,spelled_zero,0.0
+180,Insulin,N/A,missing_marker,
+192,Insulin,N/A,missing_marker,
+207,Insulin,N/A,missing_marker,
+216,Insulin,N/A,missing_marker,
+217,Insulin,N/A,missing_marker,
+219,Insulin,N/A,missing_marker,
+274,Insulin,N/A,missing_marker,
+285,Insulin,N/A,missing_marker,
+289,Insulin,N/A,missing_marker,
+321,Insulin,N/A,missing_marker,
+324,Insulin,zero,spelled_zero,0.0
+342,Insulin,zero,spelled_zero,0.0
+350,Insulin,zero,spelled_zero,0.0
+376,Insulin,N/A,missing_marker,
+379,Insulin,N/A,missing_marker,
+405,Insulin,N/A,missing_marker,
+410,Insulin,N/A,missing_marker,
+423,Insulin,N/A,missing_marker,
+424,Insulin,N/A,missing_marker,
+427,Insulin,N/A,missing_marker,
+430,Insulin,N/A,missing_marker,
+440,Insulin,N/A,missing_marker,
+441,Insulin,zero,spelled_zero,0.0
+442,Insulin,zero,spelled_zero,0.0
+460,Insulin,N/A,missing_marker,
+462,Insulin,N/A,missing_marker,
+477,Insulin,N/A,missing_marker,
+478,Insulin,N/A,missing_marker,
+494,Insulin,zero,spelled_zero,0.0
+504,Insulin,N/A,missing_marker,
+506,Insulin,N/A,missing_marker,
+508,Insulin,N/A,missing_marker,
+517,Insulin,N/A,missing_marker,
+519,Insulin,N/A,missing_marker,
+521,Insulin,zero,spelled_zero,0.0
+535,Insulin,N/A,missing_marker,
+565,Insulin,N/A,missing_marker,
+568,Insulin,N/A,missing_marker,
+576,Insulin,N/A,missing_marker,
+580,Insulin,zero,spelled_zero,0.0
+592,Insulin,N/A,missing_marker,
+602,Insulin,N/A,missing_marker,
+616,Insulin,zero,spelled_zero,0.0
+633,Insulin,N/A,missing_marker,
+641,Insulin,N/A,missing_marker,
+649,Insulin,N/A,missing_marker,
+655,Insulin,N/A,missing_marker,
+667,Insulin,zero,spelled_zero,0.0
+714,Insulin,N/A,missing_marker,
+718,Insulin,N/A,missing_marker,
+730,Insulin,N/A,missing_marker,
+748,Insulin,N/A,missing_marker,
+752,Insulin,zero,spelled_zero,0.0
+770,Insulin,zero,spelled_zero,0.0
+6,BMI,28.1 kg/m2,unit_label,28.1
+7,BMI,"43,1",comma_decimal,43.1
+10,BMI,"35,3",comma_decimal,35.3
+14,BMI, missing ,missing_marker,
+23,BMI,39.3 kg/m2,unit_label,39.3
+28,BMI,31.1 kg/m2,unit_label,31.1
+45,BMI,"22,7",comma_decimal,22.7
+55,BMI,"24,4",comma_decimal,24.4
+65,BMI,"25,0",comma_decimal,25.0
+68,BMI, missing ,missing_marker,
+78,BMI,"24,7",comma_decimal,24.7
+79,BMI,32.6 kg/m2,unit_label,32.6
+84,BMI, missing ,missing_marker,
+89,BMI, missing ,missing_marker,
+96,BMI,"23,8",comma_decimal,23.8
+101,BMI,"28,7",comma_decimal,28.7
+104,BMI,26.1 kg/m2,unit_label,26.1
+116,BMI,34.0 kg/m2,unit_label,34.0
+119,BMI, missing ,missing_marker,
+122,BMI,23.2 kg/m2,unit_label,23.2
+126,BMI,"26,8",comma_decimal,26.8
+127,BMI,33.3 kg/m2,unit_label,33.3
+132,BMI,"27,9",comma_decimal,27.9
+139,BMI,30.8 kg/m2,unit_label,30.8
+146,BMI,32.4 kg/m2,unit_label,32.4
+152,BMI, missing ,missing_marker,
+155,BMI,34.3 kg/m2,unit_label,34.3
+182,BMI,39.1 kg/m2,unit_label,39.1
+209,BMI,37.5 kg/m2,unit_label,37.5
+215,BMI,34.2 kg/m2,unit_label,34.2
+233,BMI, missing ,missing_marker,
+238,BMI,"43,6",comma_decimal,43.6
+249,BMI,31.2 kg/m2,unit_label,31.2
+250,BMI,52.3 kg/m2,unit_label,52.3
+274,BMI,25.2 kg/m2,unit_label,25.2
+283,BMI,37.9 kg/m2,unit_label,37.9
+292,BMI,"36,1",comma_decimal,36.1
+293,BMI,36.9 kg/m2,unit_label,36.9
+294,BMI,36.6 kg/m2,unit_label,36.6
+306,BMI,52.9 kg/m2,unit_label,52.9
+311,BMI, missing ,missing_marker,
+320,BMI, missing ,missing_marker,
+333,BMI,23.1 kg/m2,unit_label,23.1
+339,BMI,"33,8",comma_decimal,33.8
+341,BMI,34.2 kg/m2,unit_label,34.2
+348,BMI,38.5 kg/m2,unit_label,38.5
+355,BMI,34.4 kg/m2,unit_label,34.4
+360,BMI,39.9 kg/m2,unit_label,39.9
+363,BMI,31.2 kg/m2,unit_label,31.2
+375,BMI, missing ,missing_marker,
+382,BMI, missing ,missing_marker,
+386,BMI,25.1 kg/m2,unit_label,25.1
+395,BMI, missing ,missing_marker,
+404,BMI,"24,2",comma_decimal,24.2
+406,BMI, missing ,missing_marker,
+407,BMI, missing ,missing_marker,
+410,BMI,21.9 kg/m2,unit_label,21.9
+411,BMI,25.9 kg/m2,unit_label,25.9
+412,BMI, missing ,missing_marker,
+416,BMI,"26,2",comma_decimal,26.2
+426,BMI,30.8 kg/m2,unit_label,30.8
+428,BMI, missing ,missing_marker,
+432,BMI,"35,0",comma_decimal,35.0
+441,BMI,"18,2",comma_decimal,18.2
+453,BMI,21.2 kg/m2,unit_label,21.2
+462,BMI,25.9 kg/m2,unit_label,25.9
+472,BMI,"46,1",comma_decimal,46.1
+475,BMI,38.8 kg/m2,unit_label,38.8
+481,BMI,"25,9",comma_decimal,25.9
+489,BMI,40.7 kg/m2,unit_label,40.7
+492,BMI,"26,1",comma_decimal,26.1
+500,BMI,30.1 kg/m2,unit_label,30.1
+507,BMI, missing ,missing_marker,
+511,BMI,30.4 kg/m2,unit_label,30.4
+515,BMI,"24,2",comma_decimal,24.2
+526,BMI,34.2 kg/m2,unit_label,34.2
+528,BMI,"21,8",comma_decimal,21.8
+533,BMI,29.8 kg/m2,unit_label,29.8
+537,BMI,33.3 kg/m2,unit_label,33.3
+553,BMI,"27,4",comma_decimal,27.4
+567,BMI,32.4 kg/m2,unit_label,32.4
+569,BMI,38.6 kg/m2,unit_label,38.6
+571,BMI,31.3 kg/m2,unit_label,31.3
+572,BMI,34.3 kg/m2,unit_label,34.3
+599,BMI,45.3 kg/m2,unit_label,45.3
+607,BMI, missing ,missing_marker,
+617,BMI,36.1 kg/m2,unit_label,36.1
+621,BMI,28.2 kg/m2,unit_label,28.2
+624,BMI,"24,2",comma_decimal,24.2
+633,BMI,27.4 kg/m2,unit_label,27.4
+639,BMI,28.8 kg/m2,unit_label,28.8
+651,BMI,28.3 kg/m2,unit_label,28.3
+660,BMI,38.9 kg/m2,unit_label,38.9
+678,BMI, missing ,missing_marker,
+681,BMI,"36,0",comma_decimal,36.0
+701,BMI,34.5 kg/m2,unit_label,34.5
+709,BMI,"0,0",comma_decimal,0.0
+729,BMI, missing ,missing_marker,
+736,BMI,29.0 kg/m2,unit_label,29.0
+739,BMI,27.4 kg/m2,unit_label,27.4
+742,BMI,39.5 kg/m2,unit_label,39.5
+754,BMI,39.0 kg/m2,unit_label,39.0
+756,BMI,43.3 kg/m2,unit_label,43.3
+762,BMI,35.5 kg/m2,unit_label,35.5
+770,BMI,"30,4",comma_decimal,30.4
+777,BMI, missing ,missing_marker,
+3,DiabetesPedigree,"""0.627""",quoted_number,0.627
+4,DiabetesPedigree,"0,351",comma_decimal,0.351
+12,DiabetesPedigree,"0,232",comma_decimal,0.232
+40,DiabetesPedigree,"""0.665""",quoted_number,0.665
+56,DiabetesPedigree,"0,467",comma_decimal,0.467
+80,DiabetesPedigree,"0,37",comma_decimal,0.37
+90,DiabetesPedigree,"0,324",comma_decimal,0.324
+99,DiabetesPedigree,"0,13",comma_decimal,0.13
+100,DiabetesPedigree,"0,323",comma_decimal,0.323
+102,DiabetesPedigree,"0,325",comma_decimal,0.325
+103,DiabetesPedigree,"1,222",comma_decimal,1.222
+107,DiabetesPedigree,"""0.93""",quoted_number,0.93
+109,DiabetesPedigree,"0,207",comma_decimal,0.207
+114,DiabetesPedigree,"0,543",comma_decimal,0.543
+118,DiabetesPedigree,"""0.539""",quoted_number,0.539
+137,DiabetesPedigree,"""0.647""",quoted_number,0.647
+140,DiabetesPedigree,"0,532",comma_decimal,0.532
+143,DiabetesPedigree,"0,268",comma_decimal,0.268
+149,DiabetesPedigree,"0,096",comma_decimal,0.096
+153,DiabetesPedigree,"0,399",comma_decimal,0.399
+155,DiabetesPedigree,"1,189",comma_decimal,1.189
+167,DiabetesPedigree,"0,743",comma_decimal,0.743
+169,DiabetesPedigree,"0,256",comma_decimal,0.256
+172,DiabetesPedigree,"0,495",comma_decimal,0.495
+185,DiabetesPedigree,"""0.299""",quoted_number,0.299
+193,DiabetesPedigree,"""0.142""",quoted_number,0.142
+205,DiabetesPedigree,"0,787",comma_decimal,0.787
+207,DiabetesPedigree,"0,324",comma_decimal,0.324
+212,DiabetesPedigree,"""0.355""",quoted_number,0.355
+213,DiabetesPedigree,"0,29",comma_decimal,0.29
+218,DiabetesPedigree,"0,742",comma_decimal,0.742
+227,DiabetesPedigree,"0,666",comma_decimal,0.666
+230,DiabetesPedigree,"0,652",comma_decimal,0.652
+239,DiabetesPedigree,"0,586",comma_decimal,0.586
+254,DiabetesPedigree,"0,284",comma_decimal,0.284
+255,DiabetesPedigree,"""0.249""",quoted_number,0.249
+259,DiabetesPedigree,"0,557",comma_decimal,0.557
+266,DiabetesPedigree,"""0.2""",quoted_number,0.2
+268,DiabetesPedigree,"""0.997""",quoted_number,0.997
+284,DiabetesPedigree,"""0.28""",quoted_number,0.28
+304,DiabetesPedigree,"0,422",comma_decimal,0.422
+312,DiabetesPedigree,"0,875",comma_decimal,0.875
+326,DiabetesPedigree,"0,731",comma_decimal,0.731
+339,DiabetesPedigree,"0,932",comma_decimal,0.932
+345,DiabetesPedigree,"""0.389""",quoted_number,0.389
+363,DiabetesPedigree,"0,583",comma_decimal,0.583
+375,DiabetesPedigree,"0,545",comma_decimal,0.545
+381,DiabetesPedigree,"0,238",comma_decimal,0.238
+400,DiabetesPedigree,"""0.196""",quoted_number,0.196
+403,DiabetesPedigree,"0,161",comma_decimal,0.161
+418,DiabetesPedigree,"0,258",comma_decimal,0.258
+419,DiabetesPedigree,"1,095",comma_decimal,1.095
+425,DiabetesPedigree,"""0.496""",quoted_number,0.496
+437,DiabetesPedigree,"""1.138""",quoted_number,1.138
+446,DiabetesPedigree,"""0.955""",quoted_number,0.955
+449,DiabetesPedigree,"""0.658""",quoted_number,0.658
+455,DiabetesPedigree,"0,381",comma_decimal,0.381
+457,DiabetesPedigree,"0,498",comma_decimal,0.498
+459,DiabetesPedigree,"""0.687""",quoted_number,0.687
+466,DiabetesPedigree,"0,258",comma_decimal,0.258
+469,DiabetesPedigree,"0,269",comma_decimal,0.269
+470,DiabetesPedigree,"0,6",comma_decimal,0.6
+472,DiabetesPedigree,"0,571",comma_decimal,0.571
+488,DiabetesPedigree,"0,365",comma_decimal,0.365
+491,DiabetesPedigree,"""0.294""",quoted_number,0.294
+492,DiabetesPedigree,"""0.551""",quoted_number,0.551
+493,DiabetesPedigree,"0,629",comma_decimal,0.629
+498,DiabetesPedigree,"""0.304""",quoted_number,0.304
+502,DiabetesPedigree,"0,839",comma_decimal,0.839
+506,DiabetesPedigree,"0,738",comma_decimal,0.738
+514,DiabetesPedigree,"""0.207""",quoted_number,0.207
+520,DiabetesPedigree,"0,304",comma_decimal,0.304
+522,DiabetesPedigree,"0,582",comma_decimal,0.582
+537,DiabetesPedigree,"1,251",comma_decimal,1.251
+543,DiabetesPedigree,"0,661",comma_decimal,0.661
+556,DiabetesPedigree,"0,422",comma_decimal,0.422
+562,DiabetesPedigree,"0,3",comma_decimal,0.3
+568,DiabetesPedigree,"0,748",comma_decimal,0.748
+573,DiabetesPedigree,"0,27",comma_decimal,0.27
+575,DiabetesPedigree,"0,43",comma_decimal,0.43
+581,DiabetesPedigree,"0,245",comma_decimal,0.245
+584,DiabetesPedigree,"""0.206""",quoted_number,0.206
+604,DiabetesPedigree,"""0.19""",quoted_number,0.19
+615,DiabetesPedigree,"0,787",comma_decimal,0.787
+621,DiabetesPedigree,"""1.282""",quoted_number,1.282
+629,DiabetesPedigree,"0,206",comma_decimal,0.206
+632,DiabetesPedigree,"0,148",comma_decimal,0.148
+640,DiabetesPedigree,"0,649",comma_decimal,0.649
+644,DiabetesPedigree,"0,303",comma_decimal,0.303
+654,DiabetesPedigree,"0,466",comma_decimal,0.466
+655,DiabetesPedigree,"0,269",comma_decimal,0.269
+659,DiabetesPedigree,"""0.155""",quoted_number,0.155
+662,DiabetesPedigree,"1,292",comma_decimal,1.292
+668,DiabetesPedigree,"0,217",comma_decimal,0.217
+669,DiabetesPedigree,"0,235",comma_decimal,0.235
+671,DiabetesPedigree,"0,43",comma_decimal,0.43
+691,DiabetesPedigree,"""0.828""",quoted_number,0.828
+702,DiabetesPedigree,"""0.904""",quoted_number,0.904
+703,DiabetesPedigree,"""0.483""",quoted_number,0.483
+707,DiabetesPedigree,"""0.118""",quoted_number,0.118
+709,DiabetesPedigree,"""0.261""",quoted_number,0.261
+710,DiabetesPedigree,"0,176",comma_decimal,0.176
+713,DiabetesPedigree,"0,295",comma_decimal,0.295
+714,DiabetesPedigree,"0,439",comma_decimal,0.439
+716,DiabetesPedigree,"0,352",comma_decimal,0.352
+719,DiabetesPedigree,"""0.97""",quoted_number,0.97
+733,DiabetesPedigree,"0,323",comma_decimal,0.323
+736,DiabetesPedigree,"""0.426""",quoted_number,0.426
+737,DiabetesPedigree,"0,56",comma_decimal,0.56
+749,DiabetesPedigree,"0,358",comma_decimal,0.358
+751,DiabetesPedigree,"0,408",comma_decimal,0.408
+753,DiabetesPedigree,"""1.182""",quoted_number,1.182
+758,DiabetesPedigree,"1,057",comma_decimal,1.057
+759,DiabetesPedigree,"0,391",comma_decimal,0.391
+761,DiabetesPedigree,"""0.197""",quoted_number,0.197
+762,DiabetesPedigree,"0,278",comma_decimal,0.278
+774,DiabetesPedigree,"""0.687""",quoted_number,0.687
+776,DiabetesPedigree,"0,258",comma_decimal,0.258
+778,DiabetesPedigree,"0,37",comma_decimal,0.37
+3,Outcome,Positive,target_string,1
+4,Outcome,Negative,target_string,0
+7,Outcome,Yes,target_string,1
+11,Outcome,1,target_string,1
+14,Outcome,Pos,target_string,1
+15,Outcome,Neg,target_string,0
+17,Outcome,1,target_string,1
+18,Outcome,Yes,target_string,1
+19,Outcome,Pos,target_string,1
+21,Outcome, false ,target_string,0
+23,Outcome,Neg,target_string,0
+25,Outcome,Yes,target_string,1
+28,Outcome,1,target_string,1
+31,Outcome,Negative,target_string,0
+32,Outcome,Neg,target_string,0
+34,Outcome,Positive,target_string,1
+36,Outcome,0,target_string,0
+37,Outcome,Neg,target_string,0
+38,Outcome, false ,target_string,0
+39,Outcome,Neg,target_string,0
+40,Outcome,1,target_string,1
+46,Outcome,Pos,target_string,1
+47,Outcome,Negative,target_string,0
+48,Outcome,1,target_string,1
+53,Outcome,Negative,target_string,0
+55,Outcome,0,target_string,0
+57,Outcome,No,target_string,0
+58,Outcome,No,target_string,0
+66,Outcome, false ,target_string,0
+67,Outcome,Yes,target_string,1
+69,Outcome,Yes,target_string,1
+71,Outcome, false ,target_string,0
+74,Outcome, false ,target_string,0
+78,Outcome,Negative,target_string,0
+79,Outcome,0,target_string,0
+80,Outcome,Neg,target_string,0
+82,Outcome,Negative,target_string,0
+84,Outcome,Negative,target_string,0
+85,Outcome,No,target_string,0
+89,Outcome,Negative,target_string,0
+92,Outcome, false ,target_string,0
+94,Outcome,Neg,target_string,0
+95,Outcome, false ,target_string,0
+96,Outcome,1,target_string,1
+98,Outcome,Negative,target_string,0
+100,Outcome,No,target_string,0
+102,Outcome,Yes,target_string,1
+103,Outcome,Yes,target_string,1
+104,Outcome,0,target_string,0
+106,Outcome,0,target_string,0
+108,Outcome,0,target_string,0
+110,Outcome,0,target_string,0
+111,Outcome,0,target_string,0
+113,Outcome,Positive,target_string,1
+114,Outcome,1,target_string,1
+115,Outcome,0,target_string,0
+120,Outcome,No,target_string,0
+121,Outcome, false ,target_string,0
+122,Outcome,Neg,target_string,0
+124,Outcome,0,target_string,0
+125,Outcome,No,target_string,0
+126,Outcome,Negative,target_string,0
+128,Outcome,Pos,target_string,1
+129,Outcome,No,target_string,0
+131,Outcome,Pos,target_string,1
+133,Outcome,1,target_string,1
+137,Outcome, false ,target_string,0
+139,Outcome,0,target_string,0
+142,Outcome,0,target_string,0
+143,Outcome,Neg,target_string,0
+146,Outcome,1,target_string,1
+147,Outcome,No,target_string,0
+156,Outcome,0,target_string,0
+158,Outcome, true ,target_string,1
+162,Outcome,1,target_string,1
+163,Outcome, false ,target_string,0
+164,Outcome,Neg,target_string,0
+165,Outcome,No,target_string,0
+168,Outcome,Yes,target_string,1
+170,Outcome, false ,target_string,0
+172,Outcome, false ,target_string,0
+175,Outcome,0,target_string,0
+178,Outcome,Positive,target_string,1
+182,Outcome,Pos,target_string,1
+186,Outcome,0,target_string,0
+188,Outcome, true ,target_string,1
+192,Outcome,Positive,target_string,1
+193,Outcome,0,target_string,0
+194,Outcome,0,target_string,0
+199,Outcome, false ,target_string,0
+200,Outcome,Yes,target_string,1
+201,Outcome,1,target_string,1
+205,Outcome,Negative,target_string,0
+206,Outcome,0,target_string,0
+217,Outcome,Pos,target_string,1
+221,Outcome,1,target_string,1
+223,Outcome,1,target_string,1
+225,Outcome,0,target_string,0
+227,Outcome,Neg,target_string,0
+228,Outcome,Negative,target_string,0
+229,Outcome,Neg,target_string,0
+231,Outcome,Negative,target_string,0
+232,Outcome, false ,target_string,0
+238,Outcome,1,target_string,1
+239,Outcome,Yes,target_string,1
+241,Outcome,Positive,target_string,1
+242,Outcome, false ,target_string,0
+246,Outcome,1,target_string,1
+248,Outcome, true ,target_string,1
+251,Outcome,Negative,target_string,0
+256,Outcome,No,target_string,0
+258,Outcome, true ,target_string,1
+259,Outcome,0,target_string,0
+260,Outcome, false ,target_string,0
+263,Outcome,Negative,target_string,0
+265,Outcome, false ,target_string,0
+267,Outcome, true ,target_string,1
+269,Outcome,1,target_string,1
+274,Outcome,0,target_string,0
+275,Outcome,No,target_string,0
+279,Outcome,Positive,target_string,1
+282,Outcome,0,target_string,0
+284,Outcome,Negative,target_string,0
+285,Outcome, false ,target_string,0
+286,Outcome,Yes,target_string,1
+288,Outcome,0,target_string,0
+289,Outcome,0,target_string,0
+291,Outcome,No,target_string,0
+292,Outcome,Neg,target_string,0
+294,Outcome,Yes,target_string,1
+298,Outcome,0,target_string,0
+303,Outcome,1,target_string,1
+305,Outcome, false ,target_string,0
+307,Outcome,Negative,target_string,0
+309,Outcome, true ,target_string,1
+313,Outcome,No,target_string,0
+314,Outcome,Neg,target_string,0
+315,Outcome,1,target_string,1
+317,Outcome,Pos,target_string,1
+323,Outcome,0,target_string,0
+325,Outcome,Positive,target_string,1
+328,Outcome,0,target_string,0
+331,Outcome,Yes,target_string,1
+333,Outcome,0,target_string,0
+340,Outcome,1,target_string,1
+343,Outcome,Negative,target_string,0
+344,Outcome,Negative,target_string,0
+345,Outcome,Neg,target_string,0
+346,Outcome,0,target_string,0
+348,Outcome,Neg,target_string,0
+349,Outcome,Negative,target_string,0
+350,Outcome,No,target_string,0
+351,Outcome,No,target_string,0
+352,Outcome,Yes,target_string,1
+353,Outcome,0,target_string,0
+355,Outcome,Neg,target_string,0
+360,Outcome,1,target_string,1
+361,Outcome,0,target_string,0
+362,Outcome,1,target_string,1
+363,Outcome, true ,target_string,1
+367,Outcome, false ,target_string,0
+370,Outcome,No,target_string,0
+379,Outcome,Neg,target_string,0
+381,Outcome, true ,target_string,1
+384,Outcome,Neg,target_string,0
+386,Outcome,Neg,target_string,0
+388,Outcome,0,target_string,0
+389,Outcome,Yes,target_string,1
+392,Outcome,Neg,target_string,0
+394,Outcome,Positive,target_string,1
+403,Outcome,1,target_string,1
+407,Outcome,1,target_string,1
+408,Outcome, false ,target_string,0
+411,Outcome,1,target_string,1
+413,Outcome, false ,target_string,0
+421,Outcome,Negative,target_string,0
+423,Outcome,No,target_string,0
+424,Outcome,Neg,target_string,0
+425,Outcome,0,target_string,0
+427,Outcome,1,target_string,1
+431,Outcome,0,target_string,0
+436,Outcome,Negative,target_string,0
+439,Outcome, false ,target_string,0
+445,Outcome,0,target_string,0
+446,Outcome, true ,target_string,1
+449,Outcome,0,target_string,0
+452,Outcome,0,target_string,0
+454,Outcome,Positive,target_string,1
+457,Outcome,No,target_string,0
+459,Outcome,0,target_string,0
+464,Outcome,Neg,target_string,0
+465,Outcome,No,target_string,0
+470,Outcome,Negative,target_string,0
+471,Outcome,Pos,target_string,1
+472,Outcome, false ,target_string,0
+473,Outcome,0,target_string,0
+475,Outcome, false ,target_string,0
+476,Outcome, false ,target_string,0
+477,Outcome,No,target_string,0
+478,Outcome,0,target_string,0
+482,Outcome,Negative,target_string,0
+483,Outcome,Pos,target_string,1
+486,Outcome, false ,target_string,0
+487,Outcome,Pos,target_string,1
+488,Outcome,1,target_string,1
+490,Outcome,No,target_string,0
+495,Outcome,0,target_string,0
+496,Outcome,Yes,target_string,1
+497,Outcome,0,target_string,0
+499,Outcome,0,target_string,0
+501,Outcome, true ,target_string,1
+502,Outcome,0,target_string,0
+503,Outcome,0,target_string,0
+507,Outcome, false ,target_string,0
+511,Outcome,0,target_string,0
+512,Outcome,Neg,target_string,0
+515,Outcome,Negative,target_string,0
+516,Outcome,0,target_string,0
+517,Outcome, false ,target_string,0
+518,Outcome, true ,target_string,1
+519,Outcome,Pos,target_string,1
+521,Outcome, false ,target_string,0
+522,Outcome,0,target_string,0
+523,Outcome,No,target_string,0
+524,Outcome,Negative,target_string,0
+526,Outcome,1,target_string,1
+529,Outcome, false ,target_string,0
+530,Outcome, false ,target_string,0
+535,Outcome,Neg,target_string,0
+536,Outcome,0,target_string,0
+537,Outcome,No,target_string,0
+538,Outcome,Pos,target_string,1
+539,Outcome,0,target_string,0
+541,Outcome,Negative,target_string,0
+544,Outcome,Yes,target_string,1
+545,Outcome,1,target_string,1
+549,Outcome,1,target_string,1
+550,Outcome,Negative,target_string,0
+551,Outcome,0,target_string,0
+555,Outcome,0,target_string,0
+561,Outcome,No,target_string,0
+562,Outcome, false ,target_string,0
+563,Outcome,Positive,target_string,1
+564,Outcome,1,target_string,1
+568,Outcome,No,target_string,0
+571,Outcome,Negative,target_string,0
+581,Outcome,0,target_string,0
+585,Outcome, false ,target_string,0
+586,Outcome,No,target_string,0
+587,Outcome,Pos,target_string,1
+593,Outcome,1,target_string,1
+596,Outcome,Neg,target_string,0
+600,Outcome, false ,target_string,0
+602,Outcome,Negative,target_string,0
+603,Outcome,Negative,target_string,0
+608,Outcome,No,target_string,0
+611,Outcome,Negative,target_string,0
+614,Outcome, true ,target_string,1
+618,Outcome,Negative,target_string,0
+619,Outcome,0,target_string,0
+621,Outcome,Pos,target_string,1
+623,Outcome,Neg,target_string,0
+625,Outcome,0,target_string,0
+627,Outcome,0,target_string,0
+633,Outcome,Positive,target_string,1
+634,Outcome,Neg,target_string,0
+635,Outcome,0,target_string,0
+636,Outcome, false ,target_string,0
+639,Outcome,0,target_string,0
+641,Outcome,1,target_string,1
+642,Outcome,0,target_string,0
+643,Outcome,Neg,target_string,0
+646,Outcome,0,target_string,0
+650,Outcome,Yes,target_string,1
+651,Outcome,1,target_string,1
+655,Outcome,No,target_string,0
+657,Outcome,Negative,target_string,0
+664,Outcome,1,target_string,1
+665,Outcome, true ,target_string,1
+667,Outcome,Yes,target_string,1
+668,Outcome, false ,target_string,0
+669,Outcome,Positive,target_string,1
+670,Outcome,Yes,target_string,1
+671,Outcome, false ,target_string,0
+678,Outcome,Positive,target_string,1
+679,Outcome,Yes,target_string,1
+680,Outcome,0,target_string,0
+689,Outcome,No,target_string,0
+692,Outcome,Positive,target_string,1
+693,Outcome,0,target_string,0
+702,Outcome, false ,target_string,0
+703,Outcome,0,target_string,0
+704,Outcome,1,target_string,1
+705,Outcome,Yes,target_string,1
+706,Outcome,No,target_string,0
+711,Outcome,1,target_string,1
+713,Outcome,Neg,target_string,0
+715,Outcome, true ,target_string,1
+716,Outcome,Negative,target_string,0
+717,Outcome,Neg,target_string,0
+720,Outcome, false ,target_string,0
+725,Outcome, true ,target_string,1
+729,Outcome, false ,target_string,0
+733,Outcome,Positive,target_string,1
+734,Outcome,1,target_string,1
+738,Outcome,Negative,target_string,0
+741,Outcome,0,target_string,0
+742,Outcome,Yes,target_string,1
+748,Outcome,Negative,target_string,0
+753,Outcome, true ,target_string,1
+755,Outcome,Neg,target_string,0
+757,Outcome,Yes,target_string,1
+758,Outcome,Pos,target_string,1
+760,Outcome,Yes,target_string,1
+762,Outcome, true ,target_string,1
+763,Outcome,0,target_string,0
+764,Outcome,Pos,target_string,1
+765,Outcome,Neg,target_string,0
+766,Outcome, false ,target_string,0
+768,Outcome,0,target_string,0
+770,Outcome,0,target_string,0
+771,Outcome, false ,target_string,0
+772,Outcome,0,target_string,0
+773,Outcome, true ,target_string,1
+774,Outcome,0,target_string,0
+778,Outcome,Neg,target_string,0

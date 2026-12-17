@@ -1,0 +1,9 @@
+feature,physical_blanks_before,missing_after_token_cleanup,missing_after_clinical_rules
+Pregnancies,0,25,25
+Glucose,0,34,39
+BloodPressure,0,30,63
+SkinThickness,0,0,230
+Insulin,0,47,416
+BMI,0,21,31
+DiabetesPedigree,0,0,0
+Age,0,0,2
